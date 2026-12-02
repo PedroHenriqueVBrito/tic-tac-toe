@@ -32,7 +32,7 @@ O componente `Board` controla o estado e as regras da partida. O componente `Squ
 
 ```bash
 # clonar o repositório
-git clone https://github.com/SEU-USUARIO/tic-tac-toe-react.git
+git clone https://github.com/PedroHenriqueVBrito/tic-tac-toe
 cd tic-tac-toe-react
 
 # instalar as dependências
